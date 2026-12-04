@@ -13,7 +13,7 @@ import LoginForm from "./components/LoginForm";
 function App() {
   return (
     <>
-      {/* <Toaster/> */}
+      <Toaster/>
       <Routes>
         <Route path="/login" element={<LoginLanding />} />
         // for login the employee and admin portal
